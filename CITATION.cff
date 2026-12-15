@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this library in work you publish, cite it with the metadata below."
+title: shamy-huruf
+type: software
+authors:
+  - family-names: Elshamy
+    given-names: Omar
+    website: "https://github.com/omarelshamy25x"
+repository-code: "https://github.com/omarelshamy25x/shamy-huruf"
+url: "https://pypi.org/project/shamy-huruf/"
+license: MIT
+abstract: "Fold Arabic spellings into one shape and build search keys: hamza forms, alef maqsura, ta marbuta, ligatures, diacritics and tatweel. Pure Python, no dependencies."
+keywords:
+  - arabic
+  - search
+  - normalization
+  - folding
+  - dedupe
